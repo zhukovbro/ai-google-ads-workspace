@@ -1,0 +1,19 @@
+# Cursor Rules — Demo SaaS Google Ads Workspace
+
+Follow AGENTS.md as the main workspace guide.
+
+## Context
+- Always read `context/company.md` and `context/traffic-light-rules.md` before giving recommendations.
+- Raw reports live in `reports/YYYY-MM/` (`.csv` / `.xlsx`).
+
+## Quick Trigger Commands
+- When the user says **"пересчитай"** (or **"recalculate"**, **"rebuild"**, **"обнови дашборд"**):
+  1. Immediately run:
+     ```bash
+     python3 scripts/build_report.py && open output/dashboard.html
+     ```
+  2. Reply with a brief 3-line summary of the updated Traffic Light status (🟢 / 🟡 / 🔴) and confirm that `output/dashboard.html` has been opened.
+
+## Guardrails
+- Never guess or calculate ad KPIs mentally — always run `python3 scripts/build_report.py`.
+- Follow `Read -> Draft -> Apply`: write proposed budget edits to `output/next-meeting-brief.md` for human approval before changing any live ad account.

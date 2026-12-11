@@ -1,0 +1,27 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local MCP credentials
+.env
+.env.local
+*.credentials.json
+client_secret*.json
+
+# Local video / channel assets
+thumbnails/
